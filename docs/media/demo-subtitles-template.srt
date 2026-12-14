@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:05,000
+Welcome to the GRN Management System (ASP.NET Web Forms + SQL Server).
+
+2
+00:00:05,000 --> 00:00:11,000
+Sign in with an Admin or Employee account using role-based authentication.
+
+3
+00:00:11,000 --> 00:00:17,000
+The Dashboard shows live totals for Users, Parties (Suppliers), and GRNs.
+
+4
+00:00:17,000 --> 00:00:24,000
+Manage suppliers and vendors from the Parties module, and Admin users from Users.
+
+5
+00:00:24,000 --> 00:00:34,000
+Create a new Goods Receipt Note with multiple line items and auto-calculated amounts.
+
+6
+00:00:34,000 --> 00:00:43,000
+Browse, search, export, and inspect full GRN header and item details in View GRN.
