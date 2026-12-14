@@ -102,23 +102,28 @@ erDiagram
 
 ---
 
-## Screenshots & Demo Video
+## Demo Walkthrough
 
-> Add your captured screenshots to [`docs/images/`](docs/images/) and your subtitled demo clip to [`docs/media/`](docs/media/) (see [`docs/README.md`](docs/README.md) and [`docs/media/demo-subtitles-template.srt`](docs/media/demo-subtitles-template.srt)). Once added, uncomment the section below:
-
-<!--
-### Demo Walkthrough
 ![GRN Management System Demo](docs/media/demo.gif)
 
-### Screenshots
-| Login | Dashboard |
+---
+
+## Screenshots
+
+| Role-Based Login | Dashboard Overview |
 | :---: | :---: |
 | ![Login](docs/images/login.png) | ![Dashboard](docs/images/dashboard.png) |
 
-| Add GRN | View GRNs & Details |
+| Users Management (Admin Only) | Parties / Suppliers Management |
 | :---: | :---: |
-| ![Add GRN](docs/images/add-grn.png) | ![GRN Details](docs/images/grn-details.png) |
--->
+| ![Users](docs/images/users.png) | ![Parties](docs/images/parties.png) |
+
+| Create GRN & Line Items | View GRN List & Export |
+| :---: | :---: |
+| ![Add GRN](docs/images/add-grn.png) | ![View GRN](docs/images/view-grn.png) |
+
+### Full GRN Details
+![GRN Details](docs/images/grn-details.png)
 
 ---
 
